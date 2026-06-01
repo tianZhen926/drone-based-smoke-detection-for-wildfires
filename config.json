@@ -1,0 +1,54 @@
+{
+  "system": {
+    "log_path": "./logs",
+    "loop_interval": 0.5,
+    "max_cache_size": 1000
+  },
+  "network": {
+    "mesh_host": "0.0.0.0",
+    "mesh_port": 5000,
+    "control_ip": "127.0.0.1",
+    "control_port": 6000,
+    "timeout": 10,
+    "retry_times": 3,
+    "node_id": "drone_001"
+  },
+  "detection": {
+    "model_path": "./models/fire_detection.pt",
+    "conf_threshold": 0.6,
+    "iou_threshold": 0.5,
+    "video_source": "controlled1.avi",
+    "video_sources": [
+      "./forest1.avi",
+      "./forest2.avi",
+      "./forest3.avi"
+    ],
+    "current_video_index": 0,
+    "frame_width": 640,
+    "frame_height": 480
+  },
+  "alarm": {
+    "alert_emails": [
+      "alert@example.com"
+    ],
+    "alert_phones": [
+      "13800138000"
+    ],
+    "sound_enabled": false,
+    "popup_enabled": false,
+    "min_confidence": 0.7
+  },
+  "ui": {
+    "window_width": 1200,
+    "window_height": 800,
+    "theme": "dark",
+    "font_size": 10,
+    "update_interval": 100
+  },
+  "visualization": {
+    "heatmap_enabled": true,
+    "chart_enabled": true,
+    "history_days": 30,
+    "export_format": "png"
+  }
+}

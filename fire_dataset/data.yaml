@@ -1,0 +1,12 @@
+# YOLO数据集配置文件
+path: f:/xwechat_files/wxid_p90bmm29nb0k12_dc1e/msg/attach/01c003cca13341127fea8ba46d6e4709/2026-01/Rec/6d9f222491bc5e5a/F/5/fire_dataset  # 数据集根目录
+train: f:/xwechat_files/wxid_p90bmm29nb0k12_dc1e/msg/attach/01c003cca13341127fea8ba46d6e4709/2026-01/Rec/6d9f222491bc5e5a/F/5/fire_dataset  # 训练集
+val: f:/xwechat_files/wxid_p90bmm29nb0k12_dc1e/msg/attach/01c003cca13341127fea8ba46d6e4709/2026-01/Rec/6d9f222491bc5e5a/F/5/fire_dataset  # 验证集（使用相同目录，实际使用时会划分）
+
+# 类别名称
+names:
+  0: fire
+  1: non_fire
+
+# 类别数量
+nc: 2
